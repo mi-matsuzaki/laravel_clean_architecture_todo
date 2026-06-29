@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php --version)",
+      "Read(//Users/traconnect/jikken_files/**)",
+      "Bash(composer create-project *)",
+      "Bash(mv ca_todo_temp/* clean_architecture_laravel_todo/)",
+      "Bash(mv ca_todo_temp/.* clean_architecture_laravel_todo/)",
+      "Bash(rm -rf ca_todo_temp)",
+      "Bash(php artisan *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://127.0.0.1:8000/todos)",
+      "Bash(kill %1)"
+    ]
+  }
+}
